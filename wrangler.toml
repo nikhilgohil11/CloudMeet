@@ -4,9 +4,9 @@ pages_build_output_dir = ".svelte-kit/cloudflare"
 
 [[d1_databases]]
 binding = "DB"
-database_name = "cloudmeet"
-database_id = "YOUR_DATABASE_ID"
+database_name = "cloudmeet-db"
+database_id = "9979085b-0f47-462b-9bda-33c174c25224"
 
 [[kv_namespaces]]
 binding = "KV"
-id = "YOUR_KV_NAMESPACE_ID"
+id = "ce30e12d255a47c6a6430a4482a8085e"
